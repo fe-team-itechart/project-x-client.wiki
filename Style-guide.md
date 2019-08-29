@@ -43,6 +43,7 @@ Example: `class Login extends Component`
 
 The order of importing files should be as follows:  
 main libraries(react) -> custom libraries() -> your components -> styles
+
 Example:  
 `import React, { Component, Fragment } from 'react';`  
 `import { connect } from 'react-redux';`  
