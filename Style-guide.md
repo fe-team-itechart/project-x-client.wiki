@@ -38,8 +38,13 @@ Example: `closeModal`
 JavaScript functions must explain their behavior.  
 Example: `handleGoogleResponse, login`
 
-Classes must be named with a capital letter  
+Routes, that contains two or more words both on backend and frontend side must be written in lowercase and separated by **dash(-)** symbol.<br/>
+Example:
+`/reset-password`
+
+Classes must be named with a capital letter. If class name contains two words, the first letter must be capital.  
 Example: `class Login extends Component`
+`class MainPage extends Component`
 
 The order of importing files should be as follows:  
 main libraries(react) -> custom libraries() -> your components -> styles
