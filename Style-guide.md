@@ -60,4 +60,8 @@ Example:
 `import { loginRequest, googleLoginRequest } from '../../../actions/auth';`  
 `import validateAuth from '../../../validation/auth';`  
 
-`import styles from '../styles.module.scss';`  
+`import styles from '../styles.module.scss';`
+
+Testing:
+Create folder in testing instance folder with name `__tests__`.<br/>
+Create file with name: `<component name>.test.js`.
