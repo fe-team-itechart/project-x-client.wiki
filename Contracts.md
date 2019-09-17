@@ -41,7 +41,7 @@ Everything's okay: -
 Something's wrong: `object with errors (name, status, message)`
 
 
-BaseResponce
+## BaseResponce:
 
 `{`<br>
    `status: Number,`<br>
