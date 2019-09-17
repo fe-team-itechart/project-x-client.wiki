@@ -44,8 +44,8 @@ Something's wrong: `object with errors (name, status, message)`
 BaseResponce
 
 `{`<br>
-   `status: Number,`
-   `statusMessage: String - decode the status code and get information from the status messages Object`
-   `message: String - explain the event in this case,`
-   `data: Object - a payload of the response.`
+   `status: Number,`<br>
+   `statusMessage: String - decode the status code and get information from the status messages Object`<br>
+   `message: String - explain the event in this case,`<br>
+   `data: Object - a payload of the response.`<br>
 `}`
