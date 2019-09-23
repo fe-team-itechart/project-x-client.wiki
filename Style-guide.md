@@ -23,7 +23,10 @@ if (n < 0) {
 }
 ```
 CSS selectors must be named in underscore_case  
-Example: `social_media_container`
+Example: `socialMediaContainer`
+
+CSS styles must be used without destructuring in the components
+Example: `<div className={styles.socialMediaContainer}>...</div>`
 
 Variable and function names written as camelCase  
 Example: `confirmPassword`
