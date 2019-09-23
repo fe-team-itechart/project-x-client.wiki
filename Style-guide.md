@@ -22,7 +22,7 @@ if (n < 0) {
   alert(pow(x, n));
 }
 ```
-CSS selectors must be named in underscore_case  
+CSS selectors must be named in camelCase  
 Example: `socialMediaContainer`
 
 CSS styles must be used without destructuring in the components
