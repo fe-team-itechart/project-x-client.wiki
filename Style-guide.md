@@ -22,10 +22,10 @@ if (n < 0) {
   alert(pow(x, n));
 }
 ```
-CSS selectors must be named in camelCase 
+CSS selectors must be named in camelCase<br/>
 Example: `socialMediaContainer`
 
-CSS styles must be used without destructuring in the components
+CSS styles must be used without destructuring in the components<br/>
 Example: `<div className={styles.socialMediaContainer}>...</div>`
 
 Variable and function names written as camelCase  
