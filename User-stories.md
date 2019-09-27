@@ -28,3 +28,5 @@ User types: User, Mentor, HRW, GM/DM.
 16. As a GM/DM, I can decide on a candidate.
 17. As a GM/DM, I can indicate the reason for rejecting the candidate.
 18. As a GM/DM, I can change my mind about a candidate.
+
+![demo_structure](https://user-images.githubusercontent.com/25768503/65762012-b0a42680-e128-11e9-9d47-867de9784540.PNG)
