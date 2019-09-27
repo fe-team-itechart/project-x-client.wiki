@@ -4,11 +4,11 @@ User types: User, Mentor, HRW, GM/DM.
 2. As a user, I can see the selected course page with the full information about it.
 3. As a user, I can buy the course.
 4. As a user, I can take the course I have bought.  
-   4.1 As a user, I can see the list of lessons (modules).  
+4.1 As a user, I can see the list of lessons (modules).  
    4.2 As a user, I can see the main information about the lesson (module) selecting it.   
    4.3 As a user, I can choose lesson.  
-       4.3.1 As a user, I can do tasks in this lesson.
-   4.4 As a user, I can finish this lesson.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3.1 As a user, I can do tasks in this lesson.  
+   4.4 As a user, I can finish this lesson.  
 5. As a user, I can get the results of this course.
 6. As a user, I can get the feedback of this course.
 
