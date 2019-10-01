@@ -40,6 +40,17 @@ Response:
 Everything's okay: -
 Something's wrong: `object with errors (name, status, message)`
 
+Course Preview(get)
+Request: `id`
+Response: 
+Everything's okay: `object (title, description, numberOfLessons, rating, updateAt)`
+Something's wrong: `object with errors (name, status, message)`
+
+`{`
+`name,`
+`status, `
+`message`
+`}`
 
 ## BaseResponce:
 
